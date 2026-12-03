@@ -1,0 +1,18 @@
+{
+  "id": "solar-icons",
+  "name": "Solar Linear Icons",
+  "version": "1.0.0",
+  "minAtomdVersion": "1.2.0",
+  "description": "The Solar Linear icon style for Atomd.",
+  "author": "Atomd contributors",
+  "api": 1,
+  "contributes": {
+    "iconPacks": [
+      {
+        "id": "solar",
+        "name": "Solar Linear",
+        "path": "icons"
+      }
+    ]
+  }
+}
