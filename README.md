@@ -2,14 +2,18 @@
 
 An icon pack with 116 icons for Atomd 1.2.0 and later.
 
-## Install
+## Install from Atomd
 
-1. Download and extract the plugin ZIP from [Releases](https://github.com/ryzencool/atomd-solar-icons/releases/latest).
+In **Settings → Plugins → Community plugins**, find the icon pack and choose **Install**. Enable it in the installed plugins list, then choose it under **Settings → General → Icons**.
+
+## Manual installation
+
+1. Download and extract the plugin ZIP from [Releases](https://github.com/ryzencool/atomd-solar-icons/releases/tag/v1.0.0).
 2. Copy the extracted solar-icons folder into your vault's .atomd/plugins folder. Keep manifest.json at the root of the plugin folder.
 3. Go to **Settings → Plugins**, turn on **Developer mode**, and enable the plugin.
 4. Go to **Settings → General → Icons** and choose **Solar Linear**.
 
-This is an unsigned plugin for manual installation. It contains SVG assets and requires no runtime code.
+The manual ZIP is unsigned. The community package contains signed SVG assets and runs no background code.
 
 ## Credits
 

@@ -1,0 +1,10 @@
+{
+  "name": "Solar Linear Icons",
+  "id": "dev.atomd.plugin.solar-icons",
+  "version": "1.0.1",
+  "build": 2,
+  "entry": "App.tsx",
+  "capabilities": {
+    "host": []
+  }
+}
