@@ -1,9 +1,17 @@
 {
   "id": "solar-icons",
-  "name": "Solar Linear Icons",
+  "name": {
+    "en": "Solar Linear Icons",
+    "zh-CN": "Solar Linear 图标",
+    "zh-TW": "Solar Linear 圖示"
+  },
   "version": "1.0.1",
-  "minAtomdVersion": "1.2.0",
-  "description": "The Solar Linear icon style for Atomd.",
+  "minAtomdVersion": "1.4.0",
+  "description": {
+    "en": "The Solar Linear icon style for Atomd.",
+    "zh-CN": "Solar Linear 线条风格的图标。",
+    "zh-TW": "Solar Linear 線條風格的圖示。"
+  },
   "author": "Atomd contributors",
   "api": 1,
   "contributes": {

@@ -1,6 +1,8 @@
 # Solar Linear for Atomd
 
-An icon pack with 116 icons for Atomd 1.2.0 and later.
+[简体中文](README.zh-CN.md)
+
+An icon pack with 116 icons for Atomd 1.4.0 and later.
 
 ## Install from Atomd
 
