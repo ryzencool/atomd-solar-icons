@@ -5,7 +5,7 @@
     "zh-CN": "Solar Linear 图标",
     "zh-TW": "Solar Linear 圖示"
   },
-  "version": "1.1.0",
+  "version": "1.2.0",
   "minAtomdVersion": "1.4.0",
   "description": {
     "en": "The Solar Linear icon style for Atomd.",

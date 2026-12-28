@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-An icon pack with all of atomd's 180 icons for Atomd 1.4.0 and later.
+An icon pack with all of atomd's 182 icons for Atomd 1.4.0 and later.
 
 ## Install from Atomd
 
